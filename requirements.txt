@@ -1,0 +1,17 @@
+# Install torch and torchvision for your CUDA version first (Colab already has them).
+torch
+torchvision
+accelerate
+diffusers
+transformers
+pyiqa==0.1.16      # the version behind all our numbers; provides the Stage 1 losses and the test metrics
+setuptools<81      # openai-clip, a dependency of pyiqa 0.1.16, still needs pkg_resources
+tensorboard
+numpy
+pandas
+scipy
+pillow
+matplotlib
+einops             # FFTformer
+tqdm
+pytest             # tests only

@@ -1,0 +1,11 @@
+SADFM is built on the code of "Beyond the Ground Truth: Enhanced Supervision for Image Restoration"
+(Ryou et al., CVPR 2026), https://github.com/dhryougit/Beyond-the-Ground-Truth, Apache License 2.0.
+
+Unchanged from that repository:
+  arch/CFMG_arch.py, arch/ORNet_arch.py
+Rewritten from that repository:
+  train.py                      one script for SADFM and CFMG, with the Stage 2 loss of Eq. (5) and resume
+  enhance_gt.py, refine.py      from enhancement.py and test_refinement.py, for several lambda values
+  dataloaders/lqgt_dataset.py   training part only, without the unused LQ images
+Added by us:
+  arch/sadfm_arch.py, arch/builder.py, tools/, scripts/, tests/, notebooks/
