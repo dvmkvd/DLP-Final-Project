@@ -1,6 +1,6 @@
 # SADFM: Spatially Adaptive Directional Frequency Mixup
 
-Kuan-Ting Lin, Wei-Jie Huang, Hao-Jyun Chen (National Yang Ming Chiao Tung University)
+Kuan-Ting Lin(@35442774), Wei-Jie Huang, Hao-Jyun Chen (National Yang Ming Chiao Tung University)
 
 Course project, Group 12 · [Poster (PDF)](assets/poster.pdf)
 
